@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011247-B5AB-OrdinaryHereditaryTriangleRamseyForInfinitePalettes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "17f6234e8fd1abeb1ad44e817e144aebbc5ea2cdbbf09dec67f7db43afa9cdd1",
+      "source": {
+        "revision": "206db2ff414af16b7f6a81245ccbc16581bc051e",
+        "path": "README.md",
+        "sha256": "bfaebc6a36d889e7c692f09ff4dcff7e6b1b519bfa8893f362f7450c8cf9c603",
+        "authors": [
+          "Brian Saturnino"
+        ],
+        "locator": "Section 1, pp. 1–2, the paragraph beginning “The problem considered here asks whether”.",
+        "prior_credit": "Paul Erdős posed the underlying problem as credited by Bloom. Kevin Barreto suggested subgraph closure. Brian Saturnino stated the ordinary-hereditary question explicitly and refuted it using the sparse Ramsey theorem of Jaroslav Nešetřil and Vojtěch Rödl. Star Fleet Math provides a separate formal proof."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $S$ be a family of finite simple graphs closed under isomorphism and taking ordinary finite subgraphs. Suppose that for every positive integer $n$, some $G_n\\in S$ has a monochromatic triangle in every edge colouring with a palette of size $n$. Must it follow that for every infinite cardinal $\\kappa$ there is a simple graph $G$ such that all finite ordinary subgraphs of $G$ lie in $S$ and every edge colouring of $G$ with a palette of size $\\kappa$ has a monochromatic triangle?",
+          "title": "Infinite palettes for ordinary subgraph-closed triangle Ramsey families",
+          "value": "Records the effect of retaining the ordinary-subgraph condition on both the family and the witness, with the original quantification over infinite palettes."
+        },
+        "zh": {
+          "statement": "设有限简单图族 $S$ 在图同构和取普通有限子图下封闭。假设对每个正整数 $n$，都有某个 $G_n\\in S$，使得用大小为 $n$ 的色集给它的边染色时，任何染色都含有单色三角形。是否对每个无限基数 $\\kappa$，都存在简单图 $G$，使得 $G$ 的所有普通有限子图都属于 $S$，且用大小为 $\\kappa$ 的色集给 $G$ 的边染色时，任何染色都含有单色三角形？",
+          "title": "普通子图闭合图族的单色三角形拉姆齐性质能否推广到无限色集",
+          "value": "在图族和候选图两处明确采用普通子图，并保留对任意无限色集的量化。"
+        }
+      }
+    }
+  }
 }
